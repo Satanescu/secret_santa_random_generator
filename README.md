@@ -90,12 +90,12 @@ Each participant receives an automatic email from your Gmail account (authorized
 
 📁 Project Structure
 secret_santa/
-│
-├── secret_santa_v1.py       # main script (Secret Santa + Gmail sending)
-├── quickstart.py            # used once to generate token.json
-├── client_secret_XXXX.json  # OAuth credentials from Google Cloud
-├── token.json               # generated token after login
-└── README.md
+
+secret_santa_v1.py       # main script (Secret Santa + Gmail sending)
+quickstart.py            # used once to generate token.json
+client_secret_XXXX.json  # OAuth credentials from Google Cloud
+token.json               # generated token after login
+
 
 🚀 Setup Instructions
 1. Google Cloud Setup
